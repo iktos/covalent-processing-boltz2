@@ -1,0 +1,18 @@
+version: 1
+sequences:
+  - protein:
+      id: A
+      sequence: TTIVGVKFNNGVVIAADTRSTQGPIVADKNCAKLHRISPKIWCAGAGTAADTEAVTQLIGSNIELHSLYTSREPRVVSALQMLKQHLFKYQGHIGAYLIVAGVDPTGSHLFSIDAHGSTDVGYYLSLGSGSLAAMAVLESHWKQDLTKEEAIKLASDAIQAGIWNDLGSGSNVDVCVMEIGKDAEYLRNYLTPNVREEKQKSYKFPRGTTAVLKESIVNICD
+  - ligand:
+      id: B
+      smiles: 'CC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](C[CH:1](O)[CH:2](C)CO)C(=O)O'
+constraints:
+  - bond:
+      atom1: [A, 1, OG1]
+      atom2: [B, 1, C60]
+  - bond:
+      atom1: [A, 1, N]
+      atom2: [B, 1, C61]
+properties:
+  - affinity:
+      binder: B

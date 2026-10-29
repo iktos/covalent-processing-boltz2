@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "covalent-processing-boltz2"
+version = "0.1.0"
+description = "Reproducible covalent-ligand data processing and Boltz2 YAML workflows."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "rdkit>=2024.3.1",
+]
+
+[project.scripts]
+monocovalent-prepare-data = "covalent_processing_boltz2.monocovalent.curate:main"
+monocovalent-step1-match-smarts = "covalent_processing_boltz2.monocovalent.match_smarts:main"
+monocovalent-step2-get-atom-id = "covalent_processing_boltz2.monocovalent.apply_reactions:main"
+monocovalent-step3-write-yaml = "covalent_processing_boltz2.monocovalent.export_yaml:main"
+monocovalent-pipeline = "covalent_processing_boltz2.monocovalent.pipeline:main"
+biscovalent-prepare-data = "covalent_processing_boltz2.biscovalent.curate:main"
+biscovalent-step1-match-smarts = "covalent_processing_boltz2.biscovalent.match_smarts:main"
+biscovalent-step2-get-atom-id = "covalent_processing_boltz2.biscovalent.apply_reactions:main"
+biscovalent-step3-write-yaml = "covalent_processing_boltz2.biscovalent.export_yaml:main"
+biscovalent-pipeline = "covalent_processing_boltz2.biscovalent.pipeline:main"
+affinity-curate = "covalent_processing_boltz2.analysis.curate_affinity:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/covalent_processing_boltz2"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]

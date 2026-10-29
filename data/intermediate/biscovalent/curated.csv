@@ -1,0 +1,2 @@
+ID,PDB,Warhead,Ligand_chain,Ligand_position,Ligand_name,Resi_chain,Resi_posi,Resi_name,Proteins,smiles
+CIS02993,4YA9,Carbonyl,c,4,ASJ,H,1,THR,P25043,CC(=O)N[C@@H](CC(C)C)C(=O)N[C@@H](C)C(=O)N[C@@H](CC(=O)C1(C)CO1)C(=O)O
