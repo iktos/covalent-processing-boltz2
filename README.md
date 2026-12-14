@@ -190,3 +190,27 @@ This selects records whose `Target` is exactly `P0DTD1` and whose `Site` is
 exactly `CYS-145`. It validates the expected 553-record result and writes
 `data/analysis/CovInDB_P0DTD1_Cys145_553entries.csv`. Use `--input-csv` and
 `--output-csv` to override the standard paths.
+
+## Citation
+
+If you use this project in your research, please cite it appropriately.
+
+## Support
+
+For issues, questions, or contributions, please open an issue in the repository.
+
+## Disclaimer
+
+This source code project is provided as an example for educational and illustrative purposes only. While efforts have been made to ensure the accuracy and reliability of the code, no guarantee is made regarding its suitability for any specific purpose.
+
+By accessing and using this source code, you agree that:
+
+1. The code is provided "as is" without warranty of any kind, express or implied.
+2. You acknowledge that you are solely responsible for any consequences resulting from the use of this code.
+3. The author(s) and contributors of this code shall not be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) arising in any way out of the use of this code, even if advised of the possibility of such damage.
+4. Copyright © 2025 Iktos. All rights reserved.
+
+  
+This disclaimer does not limit or exclude any liability for death or personal injury resulting from negligence, fraud, or any other liability that cannot be excluded or limited under applicable law.
+
+Use of this source code project implies acceptance of these terms.
